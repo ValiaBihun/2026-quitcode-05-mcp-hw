@@ -4,7 +4,10 @@
   Сервер Task A і документи писались у сесії застосунку (Opus 5.5, далі Sonnet 5.5); у всіх сесіях Task B із серверами
   (міграція, лог Vercel, знімки «до» і «після», обидві перевірки форми) відповідала модель Sonnet 5.5
   (`claude-sonnet-5-5`, за журналами сесій).
-- **ОС і термінал, Node:** Windows 10 Pro 19045 · Git Bash · Node 24.21.0 · Inspector `@modelcontextprotocol/inspector@2.8.0`
+  **Повтор 28.11 після рев'ю** (докази Task B і обидва прогони Task C): CLI 2.1.332, модель Opus 5.5
+  (`claude-opus-5-5`), effort `medium`, режим `default`, усе в терміналі, а не в чаті застосунку.
+- **ОС і термінал, Node:** Windows 10 Pro 19045 · Git Bash · Node 24.21.0 · Inspector `@modelcontextprotocol/inspector@2.8.0`.
+  28.11: інша машина, Windows 11 Pro · PowerShell 5.1 · Node 24.20.0.
 
 ## Task A — сервер в Inspector
 
